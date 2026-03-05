@@ -1,0 +1,116 @@
+# Ce fichier viminfo a été généré par Vim 8.2.
+# Vous pouvez l'éditer, mais soyez prudent.
+
+# Viminfo version
+|1,4
+
+# 'encoding' dans lequel ce fichier a été écrit
+*encoding=utf-8
+
+
+# hlsearch on (H) or off (h):
+~h
+# Historique ligne de commande (chronologie décroissante) :
+:wq!
+|2,0,1772705828,,"wq!"
+:q!
+|2,0,1772705803,,"q!"
+:w
+|2,0,1772705506,,"w"
+
+# Historique chaîne de recherche (chronologie décroissante) :
+
+# Historique expression (chronologie décroissante) :
+
+# Historique ligne de saisie (chronologie décroissante) :
+
+# Historique Ligne de débogage (chronologie décroissante) :
+
+# Registres :
+
+# Marques dans le fichier :
+'0  16  0  ~/Jenkinsfile
+|4,48,16,0,1772705828,"~/Jenkinsfile"
+'1  14  4  ~/jenkinsfile
+|4,49,14,4,1772705803,"~/jenkinsfile"
+'2  4  0  ~/Dockerfile
+|4,50,4,0,1772705750,"~/Dockerfile"
+'3  15  0  ~/jenkinsfile
+|4,51,15,0,1772705510,"~/jenkinsfile"
+'4  15  0  ~/jenkinsfile
+|4,52,15,0,1772705510,"~/jenkinsfile"
+
+# Liste de sauts (le plus récent en premier) :
+-'  16  0  ~/Jenkinsfile
+|4,39,16,0,1772705828,"~/Jenkinsfile"
+-'  1  0  ~/Jenkinsfile
+|4,39,1,0,1772705816,"~/Jenkinsfile"
+-'  14  4  ~/jenkinsfile
+|4,39,14,4,1772705803,"~/jenkinsfile"
+-'  14  4  ~/jenkinsfile
+|4,39,14,4,1772705803,"~/jenkinsfile"
+-'  15  0  ~/jenkinsfile
+|4,39,15,0,1772705786,"~/jenkinsfile"
+-'  15  0  ~/jenkinsfile
+|4,39,15,0,1772705786,"~/jenkinsfile"
+-'  4  0  ~/Dockerfile
+|4,39,4,0,1772705750,"~/Dockerfile"
+-'  4  0  ~/Dockerfile
+|4,39,4,0,1772705750,"~/Dockerfile"
+-'  4  0  ~/Dockerfile
+|4,39,4,0,1772705750,"~/Dockerfile"
+-'  4  0  ~/Dockerfile
+|4,39,4,0,1772705750,"~/Dockerfile"
+-'  1  0  ~/Dockerfile
+|4,39,1,0,1772705522,"~/Dockerfile"
+-'  1  0  ~/Dockerfile
+|4,39,1,0,1772705522,"~/Dockerfile"
+-'  1  0  ~/Dockerfile
+|4,39,1,0,1772705522,"~/Dockerfile"
+-'  1  0  ~/Dockerfile
+|4,39,1,0,1772705522,"~/Dockerfile"
+-'  15  0  ~/jenkinsfile
+|4,39,15,0,1772705510,"~/jenkinsfile"
+-'  15  0  ~/jenkinsfile
+|4,39,15,0,1772705510,"~/jenkinsfile"
+-'  15  0  ~/jenkinsfile
+|4,39,15,0,1772705510,"~/jenkinsfile"
+-'  15  0  ~/jenkinsfile
+|4,39,15,0,1772705510,"~/jenkinsfile"
+-'  1  0  ~/jenkinsfile
+|4,39,1,0,1772704920,"~/jenkinsfile"
+-'  1  0  ~/jenkinsfile
+|4,39,1,0,1772704920,"~/jenkinsfile"
+-'  1  0  ~/jenkinsfile
+|4,39,1,0,1772704920,"~/jenkinsfile"
+-'  1  0  ~/jenkinsfile
+|4,39,1,0,1772704920,"~/jenkinsfile"
+-'  1  0  ~/jenkinsfile
+|4,39,1,0,1772704920,"~/jenkinsfile"
+-'  1  0  ~/jenkinsfile
+|4,39,1,0,1772704920,"~/jenkinsfile"
+
+# Historique des marques dans les fichiers (les plus récentes en premier) :
+
+> ~/Jenkinsfile
+	*	1772705822	0
+	"	16	0
+	^	16	0
+	.	15	1
+	+	15	1
+
+> ~/jenkinsfile
+	*	1772705800	0
+	"	14	4
+	^	15	1
+	.	15	0
+	+	1	30
+	+	1	99
+	+	15	0
+
+> ~/Dockerfile
+	*	1772705745	0
+	"	4	0
+	^	4	0
+	.	3	9
+	+	3	9

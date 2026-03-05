@@ -1,0 +1,49 @@
+version: '3'
+
+services:
+  web:
+    container_name: serveur-web
+    image: nginx
+    ports:
+      - "8000:80"
+    volumes:
+      - web-file:/usr/share/nginx/html
+    networks:
+      - front-web
+
+  db:
+    image: mysql
+    ports:
+      - "3306:3306"
+    volumes:
+      - db-file:/var/lib/mysql
+    environment:
+      - MYSQL_ROOT_PASSWORD=root
+    networks:
+      - back-web
+
+  ping:
+    build: .
+    networks:
+      - front-web
+      - back-web
+
+volumes:
+  web-file: {}
+  db-file: {}
+
+networks:
+  front-web:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.20.20.0/24
+
+  back-web:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.21.0.0/24
+
+         
+
