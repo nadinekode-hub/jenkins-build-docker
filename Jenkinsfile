@@ -1,16 +1,29 @@
-node {
-    def app
-    stage('clone') {
-        checkout scm
-    }
-    stage('Build image') {
-        app = docker.build("nadine/nginx")
-    }
-    stage('Test image') {
-        docker.image('nadine/nginx').withRun('-p 80:80') { c ->
-            sh 'docker ps'
-            sh 'curl localhost'
-        }
-    }
-}
+def pipelineContext = [:]
+node{
+    
+   def registryProjet = 'registry.gitlab.com/nadinekode-hub/presentation-jenkins'
+   def IMAGE = "${registryProjet}:version-${env.BUILD_ID}"
 
+   echo "IMAGE = $IMAGE"
+
+   stage('clone') {
+       checkout scm
+   }
+
+   def img = stage('Build') {
+       docker.build("$IMAGE", '.')
+   }
+    
+   stage('Run') {
+       img.withRun("--name run-${env.BUILD_ID} -p 80:80") { c ->
+           sh 'curl localhost'
+       }
+   }    
+
+   stage('Push') {
+       docker.withRegistry('https://registry.gitlab.com', 'reg1') {
+           img.push('latest')
+           img.push()
+       }
+   }
+}
